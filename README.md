@@ -59,8 +59,9 @@ I write about human oversight, decentralised federated learning and incident res
 
 ## 🐍 GitHub activity
 
-<!-- After the contribution workflow succeeds, uncomment the next line to display the animation. -->
-<!-- <img src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg" width="100%" alt="Animated GitHub contribution graph"> -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg" alt="GitHub contribution snake" width="100%" />
+</p>
 
 ## 🤝 Let's connect
 
