@@ -60,7 +60,21 @@ I write about human oversight, decentralised federated learning and incident res
 ## 🐍 GitHub activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg" alt="GitHub contribution snake" width="100%" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub contribution animation"
+      src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ## 🤝 Let's connect
