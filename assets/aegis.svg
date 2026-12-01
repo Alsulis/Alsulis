@@ -82,23 +82,16 @@
         font-size="16"
         fill="#e2e8f0">Audit</text>
 
-  <text x="230" y="202"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="19"
-        font-weight="bold"
-        class="heading">OREVIX AEGIS</text>
+ <text x="230" y="195"
+      text-anchor="middle"
+      font-family="Arial,sans-serif"
+      font-size="17"
+      class="description">AI security and governance platform.</text>
 
-  <text x="230" y="232"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="15"
-        class="description">AI security and governance platform.</text>
-
-  <text x="230" y="272"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="12"
-        class="status">In development · Conceptual architecture</text>
+<text x="230" y="243"
+      text-anchor="middle"
+      font-family="Arial,sans-serif"
+      font-size="13"
+      class="status">In development · Conceptual architecture</text>
 
 </svg>
