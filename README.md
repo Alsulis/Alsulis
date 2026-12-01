@@ -1,56 +1,69 @@
-<p align="center"><img src="assets/banner.svg" alt="Bassam Alsulis — AI Governance and Cybersecurity Researcher" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Bassam Alsulis — Research meets engineering"></p>
+<p align="center"><a href="https://bassamawadh.info"><img src="https://img.shields.io/badge/PORTFOLIO-142437?style=for-the-badge" alt="Portfolio"></a> <a href="https://linkedin.com/in/bassam-alsulis"><img src="https://img.shields.io/badge/LINKEDIN-142437?style=for-the-badge" alt="LinkedIn"></a> <a href="#-selected-work"><img src="https://img.shields.io/badge/RESEARCH-142437?style=for-the-badge" alt="Research"></a></p>
 
-<p align="center"><a href="https://bassamawadh.info">Website</a> · <a href="https://linkedin.com/in/bassam-alsulis">LinkedIn</a> · <a href="#research-focus">Research</a> · <a href="#featured-research--engineering">Projects</a></p>
+## 👋 A little about me
 
-## About me
+I'm fascinated by what happens when AI stops merely recommending actions and starts exercising authority. I explore that question through research, cybersecurity and applied engineering.
 
-I work at the intersection of artificial intelligence, cybersecurity and institutional governance. My interests centre on how intelligent systems can exercise delegated authority securely, with meaningful human oversight and clear accountability.
+By day, I work in information security management. Beyond that, I explore intelligent systems, institutional trust and the engineering behind accountable autonomy.
 
-My professional work spans information security management and non-profit leadership, alongside independent research and applied engineering.
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Research terminal: current interests and status"></p>
 
-## Research focus
+## ⚡ What I work on
 
-| Domain | Focus |
+| 🧠 AI & autonomy | 🛡️ Cybersecurity |
 |---|---|
-| AI governance | Delegated authority, accountability and institutional oversight |
-| Cybersecurity | Security architecture, resilience and incident response |
-| Agentic AI | Security boundaries and human oversight of autonomous systems |
-| AI-driven cryptanalysis | Critical evaluation and reproducibility of AI-assisted cryptographic research |
-| Federated learning | Trust and security in distributed learning systems |
+| Agentic systems, delegated authority and meaningful human oversight. | Security architecture, incident response and resilience. |
+| **⚙️ Engineering** | **🔬 Research** |
+| Secure APIs, access control and auditable systems. | Reproducibility, experimentation and critical inquiry. |
 
-## Featured research & engineering
+## 🚀 Selected work
 
-| Research or project | Direction | Status |
-|---|---|---|
-| Delegated AI Authority | Governance of AI authority in public-sector cybersecurity | Research proposal |
-| OREVIX AEGIS | AI security and governance platform | In development |
-| AI-Driven Cryptanalysis | Evaluation of AI-assisted mathematical and cryptographic research | Research in progress |
-| Federated Learning | Distributed intrusion detection and trust | Research interest |
+<table><tr><td width="50%"><img src="assets/aegis.svg" alt="Conceptual agent policy audit flow"><h3>OREVIX AEGIS</h3>AI security and governance platform. <br><sub>In development · Conceptual architecture</sub></td><td width="50%"><img src="assets/authority.svg" alt="Institution authority oversight flow"><h3>Delegated AI Authority</h3>Institutional oversight and accountability in public-sector cybersecurity.<br><sub>Doctoral research proposal</sub></td></tr><tr><td><img src="assets/federated.svg" alt="Distributed trust concept"><h3>Federated Learning</h3>Trust and security in distributed intrusion detection.<br><sub>Research interest</sub></td><td><img src="assets/crypto.svg" alt="Claim test evidence flow"><h3>AI & Cryptanalysis</h3>Critical evaluation of AI-assisted cryptographic research.<br><sub>Research exploration</sub></td></tr></table>
 
-## Research laboratory
+## 🛠️ My engineering toolkit
 
-My approach emphasises explicit assumptions, reproducible experiments, documented limitations and the separation of evidence from interpretation.
+<p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,linux,git,github&perline=7" alt="Python, FastAPI, PostgreSQL, Docker, Linux, Git and GitHub"></p>
 
-## Technical toolkit
+<p align="center"><img src="https://img.shields.io/badge/Identity-Keycloak-334155?style=flat-square" alt="Keycloak"> <img src="https://img.shields.io/badge/Security-Wazuh-1688c9?style=flat-square" alt="Wazuh"></p>
 
-Python · FastAPI · PostgreSQL · Docker · Linux · Git · Keycloak · Wazuh
+## 📡 Research radar
 
-## Research radar
+<img src="assets/radar.svg" width="100%" alt="Research interests: agentic AI, authority, cryptanalysis and distributed trust">
 
-- Autonomous AI and security boundaries
-- AI-assisted cryptanalysis and mathematical reasoning
-- Human oversight and institutional accountability
+<details><summary>How I approach research and engineering</summary>
 
-## Publications & perspectives
+Define the problem → make assumptions explicit → build a bounded experiment → test → document limitations → iterate.
 
-Selected writing topics include human oversight, trust in decentralised federated learning, and incident response for AI governance. Explore my [personal website](https://bassamawadh.info) for further information.
+</details>
 
-## Leadership & institutional engagement
+## 🔬 Research spotlight — Who authorises the agent?
 
-Information security management · Non-profit board leadership · AI and data innovation
+```mermaid
+flowchart LR
+    A[AI agent] --> B{Policy decision}
+    B -->|Allowed| C[Bounded action]
+    B -->|Review required| D[Human approval]
+    B -->|Denied| E[Block]
+    D -->|Approved| C
+    C --> F[Audit record]
+    E --> F
+    D --> F
+```
 
-## Connect & collaborate
+A conceptual illustration of delegated authority, not a claim about a deployed system. The research question is how institutions can make such boundaries meaningful, enforceable and accountable.
 
-I welcome conversations around AI governance, cybersecurity research and responsible engineering.
+## ✍️ Beyond the code
 
-<p align="center"><a href="https://bassamawadh.info">Personal website</a> · <a href="https://linkedin.com/in/bassam-alsulis">LinkedIn</a></p>
+I write about human oversight, decentralised federated learning and incident response for AI governance. Read more on my [personal website](https://bassamawadh.info).
+
+## 🐍 GitHub activity
+
+<!-- After the contribution workflow succeeds, uncomment the next line to display the animation. -->
+<!-- <img src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg" width="100%" alt="Animated GitHub contribution graph"> -->
+
+## 🤝 Let's connect
+
+Interested in AI governance, security engineering or research collaboration? Find me on [LinkedIn](https://linkedin.com/in/bassam-alsulis).
+
+<p align="center"><em>Always curious. Always building.</em></p>
