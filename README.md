@@ -19,7 +19,63 @@ By day, I work in information security management. Beyond that, I explore intell
 
 ## 🚀 Selected work
 
-<table><tr><td width="50%"><img src="assets/aegis.svg" alt="Conceptual agent policy audit flow"><h3>OREVIX AEGIS</h3>AI security and governance platform. <br><sub>In development · Conceptual architecture</sub></td><td width="50%"><img src="assets/authority.svg" alt="Institution authority oversight flow"><h3>Delegated AI Authority</h3>Institutional oversight and accountability in public-sector cybersecurity.<br><sub>Doctoral research proposal</sub></td></tr><tr><td><img src="assets/federated.svg" alt="Distributed trust concept"><h3>Federated Learning</h3>Trust and security in distributed intrusion detection.<br><sub>Research interest</sub></td><td><img src="assets/crypto.svg" alt="Claim test evidence flow"><h3>AI & Cryptanalysis</h3>Critical evaluation of AI-assisted cryptographic research.<br><sub>Research exploration</sub></td></tr></table>
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/aegis.svg"
+           width="100%"
+           alt="Conceptual agent policy audit flow">
+      <h3 align="center">OREVIX AEGIS</h3>
+      <p align="center">
+        AI security and governance platform.
+      </p>
+      <p align="center">
+        <sub>In development · Conceptual architecture</sub>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/authority.svg"
+           width="100%"
+           alt="Institution authority oversight flow">
+      <h3 align="center">Delegated AI Authority</h3>
+      <p align="center">
+        Institutional oversight and accountability
+        in public-sector cybersecurity.
+      </p>
+      <p align="center">
+        <sub>Doctoral research proposal</sub>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/federated.svg"
+           width="100%"
+           alt="Distributed trust concept">
+      <h3 align="center">Federated Learning</h3>
+      <p align="center">
+        Trust and security in distributed
+        intrusion detection.
+      </p>
+      <p align="center">
+        <sub>Research interest</sub>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/crypto.svg"
+           width="100%"
+           alt="Claim test evidence flow">
+      <h3 align="center">AI &amp; Cryptanalysis</h3>
+      <p align="center">
+        Critical evaluation of AI-assisted
+        cryptographic research.
+      </p>
+      <p align="center">
+        <sub>Research exploration</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ My engineering toolkit
 
