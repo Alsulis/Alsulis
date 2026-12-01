@@ -19,63 +19,21 @@ By day, I work in information security management. Beyond that, I explore intell
 
 ## 🚀 Selected work
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/aegis.svg"
-           width="100%"
-           alt="Conceptual agent policy audit flow">
-      <h3 align="center">OREVIX AEGIS</h3>
-      <p align="center">
-        AI security and governance platform.
-      </p>
-      <p align="center">
-        <sub>In development · Conceptual architecture</sub>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/authority.svg"
-           width="100%"
-           alt="Institution authority oversight flow">
-      <h3 align="center">Delegated AI Authority</h3>
-      <p align="center">
-        Institutional oversight and accountability
-        in public-sector cybersecurity.
-      </p>
-      <p align="center">
-        <sub>Doctoral research proposal</sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/federated.svg"
-           width="100%"
-           alt="Distributed trust concept">
-      <h3 align="center">Federated Learning</h3>
-      <p align="center">
-        Trust and security in distributed
-        intrusion detection.
-      </p>
-      <p align="center">
-        <sub>Research interest</sub>
-      </p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/crypto.svg"
-           width="100%"
-           alt="Claim test evidence flow">
-      <h3 align="center">AI &amp; Cryptanalysis</h3>
-      <p align="center">
-        Critical evaluation of AI-assisted
-        cryptographic research.
-      </p>
-      <p align="center">
-        <sub>Research exploration</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/aegis.svg" width="48%"
+       alt="OREVIX AEGIS — AI security and governance platform">
+  &nbsp;
+  <img src="assets/authority.svg" width="48%"
+       alt="Delegated AI Authority — Doctoral research proposal">
+</p>
+
+<p align="center">
+  <img src="assets/federated.svg" width="48%"
+       alt="Federated Learning — Distributed trust and security">
+  &nbsp;
+  <img src="assets/crypto.svg" width="48%"
+       alt="AI and Cryptanalysis — Critical evaluation of cryptographic research">
+</p>
 
 ## 🛠️ My engineering toolkit
 
