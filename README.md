@@ -59,29 +59,6 @@ I write about human oversight, decentralised federated learning and incident res
 
 ## 🐍 GitHub activity
 
-## 📊 Engineering telemetry
-
-<p align="center">
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Alsulis&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=22D3EE"
-    alt="GitHub statistics" />
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alsulis&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1"
-    alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img width="98%"
-    src="https://streak-stats.demolab.com?user=Alsulis&hide_border=true&background=0B1120&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF"
-    alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img width="98%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Alsulis&bg_color=0B1120&color=CBD5E1&line=38BDF8&point=22D3EE&area=true&area_color=38BDF8&hide_border=true"
-    alt="Contribution activity graph" />
-</p>
-
 <p align="center">
   <picture>
     <source
