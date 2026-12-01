@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="940" height="340"
+     viewBox="0 0 940 340">
+
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#080e1b"/>
+      <stop offset="1" stop-color="#19253d"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32"
+             patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32"
+            fill="none"
+            stroke="#26354b"
+            stroke-width=".5"/>
+    </pattern>
+  </defs>
+
+  <g font-family="Arial,sans-serif"
+     text-anchor="middle">
+
+    <!-- AI & Autonomy -->
+
+    <g transform="translate(0,0)">
+      <rect width="460" height="160"
+            rx="18" fill="url(#bg)"/>
+      <rect width="460" height="160"
+            rx="18" fill="url(#grid)" opacity=".4"/>
+
+      <g transform="translate(230,35)"
+         fill="none" stroke="#67e8f9"
+         stroke-width="1.8">
+        <path d="M0 -15L15 -7V7L0 15L-15 7V-7Z"/>
+        <circle r="4"/>
+        <path d="M0 -15V-4M15 7L4 2M-15 7L-4 2"/>
+      </g>
+
+      <text x="230" y="83"
+            font-size="22" font-weight="bold"
+            fill="#67e8f9">AI &amp; Autonomy</text>
+
+      <text x="230" y="113"
+            font-size="15" fill="#cbd5e1">
+        Agentic systems, delegated authority
+      </text>
+
+      <text x="230" y="135"
+            font-size="15" fill="#cbd5e1">
+        and meaningful human oversight.
+      </text>
+    </g>
+
+    <!-- Cybersecurity -->
+
+    <g transform="translate(480,0)">
+      <rect width="460" height="160"
+            rx="18" fill="url(#bg)"/>
+      <rect width="460" height="160"
+            rx="18" fill="url(#grid)" opacity=".4"/>
+
+      <g transform="translate(230,35)"
+         fill="none" stroke="#a5b4fc"
+         stroke-width="1.8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M0 -16L14 -10V1Q14 11 0 17Q-14 11 -14 1V-10Z"/>
+        <path d="M-6 0L-1 5L7 -5"/>
+      </g>
+
+      <text x="230" y="83"
+            font-size="22" font-weight="bold"
+            fill="#a5b4fc">Cybersecurity</text>
+
+      <text x="230" y="113"
+            font-size="15" fill="#cbd5e1">
+        Security architecture, incident
+      </text>
+
+      <text x="230" y="135"
+            font-size="15" fill="#cbd5e1">
+        response and resilience.
+      </text>
+    </g>
+
+    <!-- Engineering -->
+
+    <g transform="translate(0,180)">
+      <rect width="460" height="160"
+            rx="18" fill="url(#bg)"/>
+      <rect width="460" height="160"
+            rx="18" fill="url(#grid)" opacity=".4"/>
+
+      <g transform="translate(230,35)"
+         fill="none" stroke="#5eead4"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M-9 -10L-20 0L-9 10"/>
+        <path d="M9 -10L20 0L9 10"/>
+        <path d="M5 -15L-5 15"/>
+      </g>
+
+      <text x="230" y="83"
+            font-size="22" font-weight="bold"
+            fill="#5eead4">Engineering</text>
+
+      <text x="230" y="113"
+            font-size="15" fill="#cbd5e1">
+        Secure APIs, access control
+      </text>
+
+      <text x="230" y="135"
+            font-size="15" fill="#cbd5e1">
+        and auditable systems.
+      </text>
+    </g>
+
+    <!-- Research -->
+
+    <g transform="translate(480,180)">
+      <rect width="460" height="160"
+            rx="18" fill="url(#bg)"/>
+      <rect width="460" height="160"
+            rx="18" fill="url(#grid)" opacity=".4"/>
+
+      <g transform="translate(230,35)"
+         fill="none" stroke="#c4b5fd"
+         stroke-width="1.8"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M-6 -16H6M-4 -16V-4L-15 13Q-16 17 -11 17H11Q16 17 15 13L4 -4V-16"/>
+        <path d="M-9 5H9"/>
+        <circle cx="0" cy="11" r="2"/>
+      </g>
+
+      <text x="230" y="83"
+            font-size="22" font-weight="bold"
+            fill="#c4b5fd">Research</text>
+
+      <text x="230" y="113"
+            font-size="15" fill="#cbd5e1">
+        Reproducibility, experimentation
+      </text>
+
+      <text x="230" y="135"
+            font-size="15" fill="#cbd5e1">
+        and critical inquiry.
+      </text>
+    </g>
+
+  </g>
+</svg>
