@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="460" height="290"
-     viewBox="0 0 460 290">
+     width="460" height="255"
+     viewBox="0 0 460 255">
 
   <defs>
     <linearGradient id="bg">
@@ -82,29 +82,21 @@
         font-size="16"
         fill="#e2e8f0">Oversight</text>
 
-  <text x="230" y="202"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="19"
-        font-weight="bold"
-        class="heading">Delegated AI Authority</text>
+  <text x="230" y="195"
+      text-anchor="middle"
+      font-family="Arial,sans-serif"
+      font-size="17"
+      class="description">Institutional oversight and accountability</text>
 
-  <text x="230" y="232"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="15"
-        class="description">Institutional oversight and accountability</text>
+<text x="230" y="215"
+      text-anchor="middle"
+      font-family="Arial,sans-serif"
+      font-size="17"
+      class="description">in public-sector cybersecurity.</text>
 
-  <text x="230" y="251"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="15"
-        class="description">in public-sector cybersecurity.</text>
-
-  <text x="230" y="272"
-        text-anchor="middle"
-        font-family="Arial,sans-serif"
-        font-size="12"
-        class="status">Doctoral research proposal</text>
-
+<text x="230" y="243"
+      text-anchor="middle"
+      font-family="Arial,sans-serif"
+      font-size="13"
+      class="status">Doctoral research proposal</text>
 </svg>
