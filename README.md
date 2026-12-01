@@ -11,11 +11,11 @@ By day, I work in information security management. Beyond that, I explore intell
 
 ## ⚡ What I work on
 
-| 🧠 AI & autonomy | 🛡️ Cybersecurity |
-|---|---|
-| Agentic systems, delegated authority and meaningful human oversight. | Security architecture, incident response and resilience. |
-| **⚙️ Engineering** | **🔬 Research** |
-| Secure APIs, access control and auditable systems. | Reproducibility, experimentation and critical inquiry. |
+<p align="center">
+  <img src="assets/expertise.svg"
+       width="100%"
+       alt="AI and autonomy, cybersecurity, engineering and research">
+</p>
 
 ## 🚀 Selected work
 
