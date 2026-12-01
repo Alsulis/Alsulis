@@ -53,17 +53,11 @@ Define the problem → make assumptions explicit → build a bounded experiment 
 
 ## 🔬 Research spotlight — Who authorises the agent?
 
-```mermaid
-flowchart LR
-    A[AI agent] --> B{Policy decision}
-    B -->|Allowed| C[Bounded action]
-    B -->|Review required| D[Human approval]
-    B -->|Denied| E[Block]
-    D -->|Approved| C
-    C --> F[Audit record]
-    E --> F
-    D --> F
-```
+<p align="center">
+  <img src="assets/spotlight.svg"
+       width="100%"
+       alt="Conceptual model of delegated AI authority, policy decisions, human oversight and accountability">
+</p>
 
 A conceptual illustration of delegated authority, not a claim about a deployed system. The research question is how institutions can make such boundaries meaningful, enforceable and accountable.
 
