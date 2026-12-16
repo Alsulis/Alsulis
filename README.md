@@ -21,17 +21,17 @@ Professionally, I work in information security management, bridging research, go
 
 ## 🚀 Selected work
 
-### Doctoral research proposal
+### Doctoral Research
 
 **Governing Delegated AI Authority in Public-Sector Cybersecurity**
 
 Examining institutional dynamics of human oversight and accountability when AI systems exercise delegated authority.
 
-### Independent research
+### Independent Research
 
 **AI-Era Cryptographic Resilience**
 
-Investigating cryptographic security assumptions and critically evaluating claims about AI-assisted cryptanalysis. This is a separate research project, not the doctoral proposal.
+Investigating cryptographic security assumptions and critically evaluating claims about AI-assisted cryptanalysis. The project is independent of my proposed doctoral research.
 
 ### Research and engineering portfolio
 
@@ -67,7 +67,7 @@ Define the problem → make assumptions explicit → build a bounded experiment 
 
 </details>
 
-## 🔬 Research spotlight — Who authorises the agent?
+## 🔬 Doctoral research spotlight — Who authorises the agent?
 
 <p align="center">
   <img src="assets/spotlight.svg"
