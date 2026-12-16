@@ -36,7 +36,7 @@
   <text x="230" y="40"
         text-anchor="middle"
         font-family="Arial,sans-serif"
-        font-size="23"
+        font-size="22"
         fill="#f8fafc"
         font-weight="bold">AI-Era Cryptographic Resilience</text>
 
@@ -92,7 +92,7 @@
       text-anchor="middle"
       font-family="Arial,sans-serif"
       font-size="17"
-      class="description">cryptographic research.</text>
+      class="description">cryptanalysis claims.</text>
 
 <text x="230" y="243"
       text-anchor="middle"
