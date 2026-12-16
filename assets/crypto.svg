@@ -36,15 +36,15 @@
   <text x="230" y="40"
         text-anchor="middle"
         font-family="Arial,sans-serif"
-        font-size="25"
+        font-size="23"
         fill="#f8fafc"
-        font-weight="bold">AI &amp; Cryptanalysis</text>
+        font-weight="bold">AI-Era Cryptographic Resilience</text>
 
   <text x="230" y="65"
         text-anchor="middle"
         font-family="Arial,sans-serif"
         font-size="12"
-        fill="#c4b5fd">RESEARCH EXPLORATION</text>
+        fill="#c4b5fd">INDEPENDENT RESEARCH</text>
 
   <rect x="22" y="94" width="126" height="48"
         rx="8" fill="#15283c" stroke="#c4b5fd"/>
@@ -98,6 +98,6 @@
       text-anchor="middle"
       font-family="Arial,sans-serif"
       font-size="13"
-      class="status">Research exploration</text>
+      class="status">Independent research</text>
 
 </svg>
