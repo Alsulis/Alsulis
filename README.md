@@ -3,9 +3,11 @@
 
 ## 👋 A little about me
 
-I'm fascinated by what happens when AI stops merely recommending actions and starts exercising authority. I explore that question through research, cybersecurity and applied engineering.
+I'm interested in how intelligent systems exercise authority, how institutions govern that authority, and how the security foundations underpinning these systems withstand emerging technological threats.
 
-By day, I work in information security management. Beyond that, I explore intelligent systems, institutional trust and the engineering behind accountable autonomy.
+My research spans AI governance, cybersecurity and cryptographic resilience, combining institutional inquiry with applied engineering and empirical investigation.
+
+Professionally, I work in information security management, bridging research, governance and operational security.
 
 <p align="center"><img src="assets/terminal.svg" width="100%" alt="Research terminal: current interests and status"></p>
 
@@ -18,6 +20,20 @@ By day, I work in information security management. Beyond that, I explore intell
 </p>
 
 ## 🚀 Selected work
+
+### Doctoral research proposal
+
+**Governing Delegated AI Authority in Public-Sector Cybersecurity**
+
+Examining institutional dynamics of human oversight and accountability when AI systems exercise delegated authority.
+
+### Independent research
+
+**AI-Era Cryptographic Resilience**
+
+Investigating cryptographic security assumptions and critically evaluating claims about AI-assisted cryptanalysis. This is a separate research project, not the doctoral proposal.
+
+### Research and engineering portfolio
 
 <p align="center">
   <img src="assets/aegis.svg" width="48%"
@@ -32,7 +48,7 @@ By day, I work in information security management. Beyond that, I explore intell
        alt="Federated Learning — Distributed trust and security">
   &nbsp;
   <img src="assets/crypto.svg" width="48%"
-       alt="AI and Cryptanalysis — Critical evaluation of cryptographic research">
+       alt="AI-Era Cryptographic Resilience — Independent research">
 </p>
 
 ## 🛠️ My engineering toolkit
@@ -61,32 +77,16 @@ Define the problem → make assumptions explicit → build a bounded experiment 
 
 A conceptual illustration of delegated authority, not a claim about a deployed system. The research question is how institutions can make such boundaries meaningful, enforceable and accountable.
 
+## 🔐 Independent research spotlight — Can cryptography withstand the AI era?
+
+This research examines how emerging AI capabilities may affect cryptographic security assumptions, including in post-quantum cryptography. The emphasis is on evidence, reproducibility and the distinction between demonstrated results and speculative claims. No cryptographic break or completed experimental result is claimed here.
+
 ## ✍️ Beyond the code
 
 I write about human oversight, decentralised federated learning and incident response for AI governance. Read more on my [personal website](https://bassamawadh.info).
 
-## 🐍 GitHub activity
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg"
-    />
-    <img
-      alt="GitHub contribution animation"
-      src="https://raw.githubusercontent.com/Alsulis/Alsulis/output/github-snake.svg"
-      width="100%"
-    />
-  </picture>
-</p>
-
 ## 🤝 Let's connect
 
-Interested in AI governance, security engineering or research collaboration? Find me on [LinkedIn](https://linkedin.com/in/bassam-alsulis).
+Interested in AI governance, cryptographic resilience, security engineering or research collaboration? Find me on [LinkedIn](https://linkedin.com/in/bassam-alsulis).
 
 <p align="center"><em>Always curious. Always building.</em></p>
